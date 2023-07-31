@@ -1,3 +1,7 @@
+## Rich pod floating toolbar position shifts
+
+The position of the toolbar tends to mess up after inactive browser tabs. A refresh typically solve it.
+
 ## Dashboard is not updated after renaming
 
 After renaming a project, when you return to the dashboard, you need to refresh to see the updated names.
